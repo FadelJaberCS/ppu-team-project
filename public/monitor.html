@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مراقبة بيانات بتير | بتير</title>
+<link rel="stylesheet" href="./styles.css"><link rel="stylesheet" href="./identity.css"><link rel="stylesheet" href="./brand.css"><link rel="stylesheet" href="./database-pages.css">
+<link rel="icon" href="./brand/favicon.svg" type="image/svg+xml"></head>
+<body class="db-page" data-page="monitor">
+<header class="db-header"><a class="brand" href="/"><img class="brand-emblem brand-image" src="./brand/emblem.svg" alt=""><span class="brand-copy"><strong>بتير</strong><small>BATTIR</small></span></a>
+<nav aria-label="صفحات البيانات"><a href="/monitor.html" aria-current="page">مراقبة البيانات</a><a href="/schemas.html">نماذج القواعد</a><a href="/">الرئيسية ←</a></nav></header>
+<main class="db-main"><p class="eyebrow eyebrow-dark">بتير · مختبر البيانات</p>
+<h1>مراقبة <span>بيانات المنصة</span></h1>
+<p class="db-lead">لقطة مباشرة من بيانات بتير في قواعد البيانات الأربع. تتجدد الأرقام والأمثلة تلقائيًا.</p>
+<div class="db-toolbar"><span id="readTime" role="status">جارٍ قراءة البيانات…</span><div><button id="refreshNow" type="button">تحديث الآن</button><button id="toggleRefresh" type="button" aria-pressed="false">إيقاف التحديث التلقائي</button></div></div>
+<div id="dbCards" class="db-cards" aria-live="polite"></div>
+<section class="monitor-bookings" aria-labelledby="monitorBookingTitle">
+<h2 id="monitorBookingTitle">إدارة طلبات الحجز</h2>
+<p>طلبات تجريبية للعرض دون تسجيل دخول. القرارات هنا تخص هذه الأمثلة فقط.</p>
+<button id="resetDemoBookings" type="button">إعادة الطلبات التجريبية</button>
+<p id="monitorBookingMessage" role="status" aria-live="polite"></p>
+<div id="monitorBookings"></div>
+</section>
+<section class="live-booking-panel"><h2>إجراءات مقدم الخدمة الفعلية</h2>
+<p>سجّل الدخول بحساب مقدم الخدمة لعرض طلباته وإدارتها.</p>
+<div id="liveProviderLogin"></div><p id="liveBookingMessage" role="status"></p><div id="liveBookings"></div></section>
+<section class="event-panel"><h2>سجل تغيّرات المنصة</h2><p>آخر ٨٠ عملية مسجلة من تطبيق بتير.</p><ul id="eventFeed" aria-live="polite"></ul></section>
+</main><script type="module" src="./database-pages.js"></script><script type="module" src="./monitor-bookings.js"></script><script type="module" src="./monitor-live-bookings.js"></script><script type="module" src="./monitor-events.js"></script></body></html>

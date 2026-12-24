@@ -1,0 +1,56 @@
+# Optional overlay for a three-node Cassandra cluster.
+services:
+  cassandra-2:
+    image: cassandra:5.0.9
+    restart: unless-stopped
+    environment:
+      MAX_HEAP_SIZE: 512M
+      HEAP_NEWSIZE: 100M
+      CASSANDRA_CLUSTER_NAME: Test Cluster
+      CASSANDRA_SEEDS: cassandra
+      CASSANDRA_DC: datacenter1
+      CASSANDRA_RACK: rack1
+    volumes:
+      - cassandra_cluster_2:/var/lib/cassandra
+    depends_on:
+      cassandra:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "cqlsh 127.0.0.1 -e 'SELECT release_version FROM system.local' >/dev/null 2>&1"]
+      interval: 10s
+      timeout: 10s
+      retries: 30
+      start_period: 90s
+  cassandra-3:
+    image: cassandra:5.0.9
+    restart: unless-stopped
+    environment:
+      MAX_HEAP_SIZE: 512M
+      HEAP_NEWSIZE: 100M
+      CASSANDRA_CLUSTER_NAME: Test Cluster
+      CASSANDRA_SEEDS: cassandra
+      CASSANDRA_DC: datacenter1
+      CASSANDRA_RACK: rack1
+    volumes:
+      - cassandra_cluster_3:/var/lib/cassandra
+    depends_on:
+      cassandra-2:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "cqlsh 127.0.0.1 -e 'SELECT release_version FROM system.local' >/dev/null 2>&1"]
+      interval: 10s
+      timeout: 10s
+      retries: 30
+      start_period: 90s
+  app:
+    environment:
+      CASSANDRA_KEYSPACE: heritage_tourism_cluster
+      CASSANDRA_REPLICATION_MODE: network
+    depends_on:
+      cassandra-2:
+        condition: service_healthy
+      cassandra-3:
+        condition: service_healthy
+volumes:
+  cassandra_cluster_2:
+  cassandra_cluster_3:

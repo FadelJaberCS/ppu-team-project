@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 390" role="img" aria-labelledby="title desc">
+<title id="title">رسم رمزي مستوحى من حنظلة</title><desc id="desc">طفل من الخلف بشعر شائك ويدين متشابكتين، أمام مدرجات وأغصان زيتون.</desc>
+<defs><pattern id="grain" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="3" r=".7" fill="#20352a" opacity=".2"/></pattern><pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 5L5 0" stroke="#182720" stroke-width=".8" opacity=".42"/></pattern></defs>
+<rect width="360" height="390" rx="14" fill="#e9ddbd"/><rect width="360" height="390" rx="14" fill="url(#grain)"/>
+<circle cx="180" cy="170" r="133" fill="#f5e9ca" stroke="#9b8558" stroke-width="1.5"/>
+<g fill="none" stroke="#a38f64" stroke-width="2" opacity=".65"><path d="M28 234Q82 211 132 225T332 220M24 251Q83 229 137 243T337 239M31 272Q93 250 150 264T330 256M45 290Q100 272 155 282T310 276"/></g>
+<g stroke="#26352a" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round">
+<path fill="#d6ab7f" d="M144 305l-4 34-15 12q-7 7 4 10l30-2q9-1 9-8l-1-42zM191 309l2 42q0 9 11 9l29 1q11-3 3-10l-15-12-4-34z"/>
+<path fill="#65724c" d="M138 234l-4 76 34 7 14-49 8 49 34-7-6-78z"/>
+<path fill="url(#hatch)" d="M138 234l-4 76 34 7 14-49 8 49 34-7-6-78z"/>
+<path fill="#e4c496" d="M147 133q-22 3-31 26l-13 50 20 10 17-31-6 58q45 14 91 0l-6-57 17 31 19-11-14-51q-8-22-32-25z"/>
+<path fill="#d6ab7f" d="M105 206q-5 15 5 23l41 22q8 6 17 2l13-10-12-11-17 4-30-29zM253 207q5 14-6 22l-39 22q-8 6-17 2l-13-10 12-11 16 4 31-29z"/>
+<path fill="#d6ab7f" d="M160 239l12-9 15 4 13 9-10 11-16-5-9 3-10-6z"/>
+<path fill="#d6ab7f" d="M145 98q-7 12 1 29l13 12 42 0 15-14q8-17-1-29z"/>
+<path fill="#222b24" d="M139 107l-5-15 7-2-6-16 13 2-3-17 13 7 5-19 11 12 8-18 9 17 13-13 3 20 16-8-2 18 13-1-8 17 5 8-13 13-14-7-11 7-12-6-13 6-13-7z"/>
+<path fill="#b48a5d" d="M191 151l20 3-2 19-20-3zM142 220l16 4-4 17-16-4z"/>
+<g fill="none" stroke-width="1.7"><path d="M194 155l13 14m-13-2 14-10M140 225l12 11m-12-1 12-8M142 184l5-20m66 21-5-20M152 209q27 8 55 0M165 242l13-6m-5 12 13-9m-4 12 11-8M138 350l12 1m57 0 13 1"/></g>
+</g>
+<path d="M81 371q98 10 198 0" fill="none" stroke="#7b6847" stroke-width="2"/>
+</svg>

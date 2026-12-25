@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-label="رسم توضيحي لمشهد تراثي فلسطيني">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d7bd82"/><stop offset=".52" stop-color="#b47f53"/><stop offset="1" stop-color="#465d49"/></linearGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e8d9b8"/><stop offset="1" stop-color="#b7a17c"/></linearGradient>
+    <pattern id="tile" width="72" height="72" patternUnits="userSpaceOnUse"><path d="M36 0 72 36 36 72 0 36Z" fill="none" stroke="#fff6df" stroke-opacity=".17"/><path d="M36 15 57 36 36 57 15 36Z" fill="none" stroke="#fff6df" stroke-opacity=".16"/></pattern>
+  </defs>
+  <rect width="1200" height="700" fill="url(#sky)"/><rect width="1200" height="700" fill="url(#tile)"/>
+  <circle cx="845" cy="185" r="110" fill="#f3e4bd" fill-opacity=".57"/>
+  <path d="M0 505Q220 380 440 480T900 450T1200 475V700H0Z" fill="#819073"/>
+  <path d="M0 585Q210 440 445 550T890 520T1200 560V700H0Z" fill="#4f674e"/>
+  <path d="M385 700V350Q385 165 600 165T815 350V700Z" fill="url(#stone)"/>
+  <path d="M422 700V358Q422 207 600 207T778 358V700Z" fill="none" stroke="#876f50" stroke-opacity=".7" stroke-width="3"/>
+  <path d="M500 700V420Q500 335 600 335T700 420V700Z" fill="#2c483d"/>
+  <path d="M528 700V425Q528 360 600 360T672 425V700Z" fill="none" stroke="#d7c49d" stroke-opacity=".65" stroke-width="3"/>
+  <g stroke="#534831" stroke-width="9" fill="none" stroke-linecap="round">
+    <path d="M980 700Q1020 560 1005 410T1038 180"/>
+    <path d="M1023 385Q1080 330 1100 245M1016 470Q945 415 930 340M1010 550Q1085 520 1132 445"/>
+  </g>
+  <g fill="#688057">
+    <ellipse cx="1102" cy="238" rx="45" ry="20" transform="rotate(-26 1102 238)"/><ellipse cx="928" cy="335" rx="45" ry="20" transform="rotate(28 928 335)"/>
+    <ellipse cx="1132" cy="442" rx="45" ry="20" transform="rotate(-25 1132 442)"/><ellipse cx="1011" cy="202" rx="45" ry="20" transform="rotate(23 1011 202)"/>
+    <ellipse cx="1072" cy="365" rx="42" ry="19" transform="rotate(29 1072 365)"/><ellipse cx="955" cy="485" rx="42" ry="19" transform="rotate(-28 955 485)"/>
+  </g>
+</svg>

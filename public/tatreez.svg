@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="36" viewBox="0 0 72 36">
+<defs><path id="x" d="M-2-2l4 4m0-4-4 4" fill="none" stroke="#a52232" stroke-width="1.8" stroke-linecap="square"/></defs>
+<g><use href="#x" x="4" y="18"/><use href="#x" x="8" y="14"/><use href="#x" x="12" y="10"/><use href="#x" x="16" y="6"/><use href="#x" x="20" y="10"/><use href="#x" x="24" y="14"/><use href="#x" x="28" y="18"/><use href="#x" x="24" y="22"/><use href="#x" x="20" y="26"/><use href="#x" x="16" y="30"/><use href="#x" x="12" y="26"/><use href="#x" x="8" y="22"/>
+<use href="#x" x="40" y="18"/><use href="#x" x="44" y="14"/><use href="#x" x="48" y="10"/><use href="#x" x="52" y="6"/><use href="#x" x="56" y="10"/><use href="#x" x="60" y="14"/><use href="#x" x="64" y="18"/><use href="#x" x="60" y="22"/><use href="#x" x="56" y="26"/><use href="#x" x="52" y="30"/><use href="#x" x="48" y="26"/><use href="#x" x="44" y="22"/><use href="#x" x="16" y="18"/><use href="#x" x="52" y="18"/></g>
+<path d="M0 1h72M0 35h72" stroke="#a52232" stroke-width="1" stroke-dasharray="2 2"/>
+</svg>

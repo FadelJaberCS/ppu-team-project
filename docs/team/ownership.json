@@ -1,0 +1,410 @@
+[
+  {
+    "path": ".dockerignore",
+    "owner": "mahmoud"
+  },
+  {
+    "path": ".env.example",
+    "owner": "mahmoud"
+  },
+  {
+    "path": ".gitignore",
+    "owner": "mahmoud"
+  },
+  {
+    "path": "Dockerfile",
+    "owner": "mahmoud"
+  },
+  {
+    "path": "package.json",
+    "owner": "mahmoud"
+  },
+  {
+    "path": "package-lock.json",
+    "owner": "mahmoud"
+  },
+  {
+    "path": "docker-compose.yml",
+    "owner": "mahmoud"
+  },
+  {
+    "path": "src/server.js",
+    "owner": "mahmoud"
+  },
+  {
+    "path": "src/seed.js",
+    "owner": "mahmoud"
+  },
+  {
+    "path": "src/catalog.js",
+    "owner": "mahmoud"
+  },
+  {
+    "path": "src/db/mongo.js",
+    "owner": "mahmoud"
+  },
+  {
+    "path": "src/routes/api.js",
+    "owner": "mahmoud"
+  },
+  {
+    "path": "src/routes/catalog.js",
+    "owner": "mahmoud"
+  },
+  {
+    "path": "src/routes/service-pages.js",
+    "owner": "mahmoud"
+  },
+  {
+    "path": "src/services/bookings.js",
+    "owner": "mahmoud"
+  },
+  {
+    "path": "src/services/demo-providers.js",
+    "owner": "mahmoud"
+  },
+  {
+    "path": "public/index.html",
+    "owner": "mahmoud"
+  },
+  {
+    "path": "public/app.js",
+    "owner": "mahmoud"
+  },
+  {
+    "path": "public/booking.html",
+    "owner": "mahmoud"
+  },
+  {
+    "path": "public/booking.js",
+    "owner": "mahmoud"
+  },
+  {
+    "path": "public/catalog.html",
+    "owner": "mahmoud"
+  },
+  {
+    "path": "public/catalog.js",
+    "owner": "mahmoud"
+  },
+  {
+    "path": "public/catalog.css",
+    "owner": "mahmoud"
+  },
+  {
+    "path": "public/provider.html",
+    "owner": "mahmoud"
+  },
+  {
+    "path": "public/provider.js",
+    "owner": "mahmoud"
+  },
+  {
+    "path": "public/reviews.html",
+    "owner": "mahmoud"
+  },
+  {
+    "path": "public/reviews.js",
+    "owner": "mahmoud"
+  },
+  {
+    "path": "public/service-common.js",
+    "owner": "mahmoud"
+  },
+  {
+    "path": "docs/team/README.md",
+    "owner": "mahmoud"
+  },
+  {
+    "path": "docs/team/ownership.json",
+    "owner": "mahmoud"
+  },
+  {
+    "path": "docs/team/mahmoud.md",
+    "owner": "mahmoud"
+  },
+  {
+    "path": "src/db/neo4j.js",
+    "owner": "lujain"
+  },
+  {
+    "path": "src/services/graph.js",
+    "owner": "lujain"
+  },
+  {
+    "path": "src/services/city-catalog.js",
+    "owner": "lujain"
+  },
+  {
+    "path": "src/services/data-projections.js",
+    "owner": "lujain"
+  },
+  {
+    "path": "src/services/semantic.js",
+    "owner": "lujain"
+  },
+  {
+    "path": "src/update-catalog.js",
+    "owner": "lujain"
+  },
+  {
+    "path": "public/guides.html",
+    "owner": "lujain"
+  },
+  {
+    "path": "public/guesthouses.html",
+    "owner": "lujain"
+  },
+  {
+    "path": "public/directory.js",
+    "owner": "lujain"
+  },
+  {
+    "path": "public/identity.css",
+    "owner": "lujain"
+  },
+  {
+    "path": "public/brand.css",
+    "owner": "lujain"
+  },
+  {
+    "path": "public/handala-tribute.svg",
+    "owner": "lujain"
+  },
+  {
+    "path": "public/heritage-art.svg",
+    "owner": "lujain"
+  },
+  {
+    "path": "public/keffiyeh.svg",
+    "owner": "lujain"
+  },
+  {
+    "path": "public/olive-branch.svg",
+    "owner": "lujain"
+  },
+  {
+    "path": "public/palestine-flag.svg",
+    "owner": "lujain"
+  },
+  {
+    "path": "public/tatreez.svg",
+    "owner": "lujain"
+  },
+  {
+    "path": "public/terrace-lines.svg",
+    "owner": "lujain"
+  },
+  {
+    "path": "public/sources.html",
+    "owner": "lujain"
+  },
+  {
+    "path": "public/sources.js",
+    "owner": "lujain"
+  },
+  {
+    "path": "public/sources.css",
+    "owner": "lujain"
+  },
+  {
+    "path": "public/photo-credits.html",
+    "owner": "lujain"
+  },
+  {
+    "path": "public/brand/emblem.svg",
+    "owner": "lujain"
+  },
+  {
+    "path": "public/brand/favicon.svg",
+    "owner": "lujain"
+  },
+  {
+    "path": "public/brand/fonts/Cairo.ttf",
+    "owner": "lujain"
+  },
+  {
+    "path": "public/brand/fonts/Montserrat.ttf",
+    "owner": "lujain"
+  },
+  {
+    "path": "public/brand/fonts/Poppins.ttf",
+    "owner": "lujain"
+  },
+  {
+    "path": "public/brand/fonts/Tajawal.ttf",
+    "owner": "lujain"
+  },
+  {
+    "path": "public/images/battir-terraces.jpg",
+    "owner": "lujain"
+  },
+  {
+    "path": "public/images/hebron-old-city.jpg",
+    "owner": "lujain"
+  },
+  {
+    "path": "public/images/wadi-qelt.jpg",
+    "owner": "lujain"
+  },
+  {
+    "path": "docs/team/lujain.md",
+    "owner": "lujain"
+  },
+  {
+    "path": "src/db/redis.js",
+    "owner": "dalia"
+  },
+  {
+    "path": "src/services/cache.js",
+    "owner": "dalia"
+  },
+  {
+    "path": "src/services/data-events.js",
+    "owner": "dalia"
+  },
+  {
+    "path": "src/services/redis-vectors.js",
+    "owner": "dalia"
+  },
+  {
+    "path": "src/services/semantic-encoder.js",
+    "owner": "dalia"
+  },
+  {
+    "path": "src/rebuild-semantic.js",
+    "owner": "dalia"
+  },
+  {
+    "path": "compose.redis-vector.yml",
+    "owner": "dalia"
+  },
+  {
+    "path": "compose.semantic.yml",
+    "owner": "dalia"
+  },
+  {
+    "path": "compose.scale.yml",
+    "owner": "dalia"
+  },
+  {
+    "path": "deploy/battir-gateway.conf",
+    "owner": "dalia"
+  },
+  {
+    "path": "encoder/Dockerfile",
+    "owner": "dalia"
+  },
+  {
+    "path": "encoder/encode.py",
+    "owner": "dalia"
+  },
+  {
+    "path": "scripts/export-team.ps1",
+    "owner": "dalia"
+  },
+  {
+    "path": "public/semantic.html",
+    "owner": "dalia"
+  },
+  {
+    "path": "public/semantic.js",
+    "owner": "dalia"
+  },
+  {
+    "path": "public/styles.css",
+    "owner": "dalia"
+  },
+  {
+    "path": "public/sections.css",
+    "owner": "dalia"
+  },
+  {
+    "path": "public/services.css",
+    "owner": "dalia"
+  },
+  {
+    "path": "docs/team/dalia.md",
+    "owner": "dalia"
+  },
+  {
+    "path": "src/db/cassandra.js",
+    "owner": "fadel"
+  },
+  {
+    "path": "src/services/analytics.js",
+    "owner": "fadel"
+  },
+  {
+    "path": "src/services/booking-projections.js",
+    "owner": "fadel"
+  },
+  {
+    "path": "src/services/database-dashboard.js",
+    "owner": "fadel"
+  },
+  {
+    "path": "src/services/observed-schemas.js",
+    "owner": "fadel"
+  },
+  {
+    "path": "src/routes/database-dashboard.js",
+    "owner": "fadel"
+  },
+  {
+    "path": "src/rebuild-visits.js",
+    "owner": "fadel"
+  },
+  {
+    "path": "src/demo-overview.js",
+    "owner": "fadel"
+  },
+  {
+    "path": "compose.cassandra-cluster.yml",
+    "owner": "fadel"
+  },
+  {
+    "path": "README.md",
+    "owner": "fadel"
+  },
+  {
+    "path": "docs/course-delivery.md",
+    "owner": "fadel"
+  },
+  {
+    "path": "tests/smoke.mjs",
+    "owner": "fadel"
+  },
+  {
+    "path": "public/monitor.html",
+    "owner": "fadel"
+  },
+  {
+    "path": "public/monitor-bookings.js",
+    "owner": "fadel"
+  },
+  {
+    "path": "public/monitor-live-bookings.js",
+    "owner": "fadel"
+  },
+  {
+    "path": "public/monitor-events.js",
+    "owner": "fadel"
+  },
+  {
+    "path": "public/schemas.html",
+    "owner": "fadel"
+  },
+  {
+    "path": "public/database-pages.js",
+    "owner": "fadel"
+  },
+  {
+    "path": "public/database-pages.css",
+    "owner": "fadel"
+  },
+  {
+    "path": "docs/team/fadel.md",
+    "owner": "fadel"
+  }
+]

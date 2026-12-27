@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>إنشاء حجز | بتير</title><link rel="stylesheet" href="/styles.css">
+<style>
+.booking-page{max-width:850px;margin:40px auto;padding:0 18px 50px}
+.booking-panel{background:#fffdf8;border:1px solid #d8cbb8;border-radius:20px;padding:24px;margin:18px 0;color:#173c34}
+.booking-panel h1,.booking-panel h2{margin:0 0 14px}
+.booking-panel img{width:100%;height:240px;object-fit:cover;border-radius:12px}
+.booking-panel label{display:block;margin:12px 0}
+.booking-panel input,.booking-panel select{display:block;width:100%;padding:10px;border:1px solid #b9b4a7;border-radius:8px;background:white;color:#173c34;font:inherit}
+.booking-panel button,.booking-back{display:inline-block;padding:10px 18px;border:0;border-radius:9px;background:#174438;color:white;text-decoration:none;cursor:pointer;font:inherit}
+#providerDetails{padding:12px;background:#e9eee5;border-radius:10px;line-height:1.8}
+#message{min-height:24px}
+[hidden]{display:none!important}
+</style>
+  <link rel="stylesheet" href="/identity.css">
+    <link rel="stylesheet" href="./brand.css">
+  <link rel="icon" type="image/svg+xml" href="./brand/favicon.svg">
+  </head>
+<body>
+    <div class="identity-ribbon"><img src="/palestine-flag.svg" alt="علم فلسطين"><a href="/#culture">بتير · من التراث الفلسطيني</a></div>
+<main class="booking-page">
+<a class="booking-back" href="/">العودة إلى بتير</a> <a class="booking-back" href="/guides.html">المرشدون</a> <a class="booking-back" href="/guesthouses.html">بيوت الضيافة</a> <a class="booking-back" href="/provider.html">لوحة مقدم الخدمة</a>
+<section class="booking-panel">
+<p class="eyebrow eyebrow-dark">بتير · تخطيط الرحلة</p>
+<h1>إنشاء حجز</h1>
+<p>اختر الموقع ثم المرشد أو بيت الضيافة المناسب لك.</p>
+<label>الموقع<select id="siteSelect" required></select></label>
+<img id="siteImage" alt="" hidden>
+<a id="imageCredit" target="_blank" rel="noreferrer"></a>
+</section>
+<section class="booking-panel" id="loginPanel" hidden>
+<h2>تسجيل الدخول</h2>
+<form id="loginForm">
+<label>البريد الإلكتروني<input name="email" type="email" required></label>
+<label>كلمة المرور<input name="password" type="password" required></label>
+<button>دخول للمتابعة</button>
+</form>
+<p>لإنشاء حساب جديد، <a href="/">ارجع إلى الصفحة الرئيسية</a>.</p>
+</section>
+<section class="booking-panel">
+<h2>تفاصيل الطلب</h2>
+<form id="reserveForm">
+<label>نوع الخدمة<select id="serviceType"><option value="tour">جولة مع مرشد</option><option value="stay">إقامة في بيت ضيافة</option></select></label>
+<label>مقدم الخدمة<select id="providerSelect" required></select></label>
+<p id="providerDetails"></p>
+<label>تاريخ الجولة أو الوصول<input id="startDate" type="date" required></label>
+<label id="timeField">وقت الجولة<input id="startTime" type="time" value="12:00" required></label>
+<p id="availability" role="status"></p>
+<label id="endField" hidden>تاريخ المغادرة<input id="endDate" type="date"></label>
+<label>عدد الزوار<input id="guestCount" type="number" min="1" max="12" value="2" required></label>
+<button id="submitBooking" type="submit">إرسال طلب الحجز</button>
+</form>
+<p>حالة الطلب عند الإرسال تنتظر موافقة مقدم الخدمة.</p>
+<p id="message" role="status" aria-live="polite"></p>
+<p>بيانات المرشدين وبيوت الضيافة المضافة تجريبية لأغراض المشروع.</p>
+</section>
+</main>
+<script type="module" src="/booking.js"></script>
+</body>
+</html>
+

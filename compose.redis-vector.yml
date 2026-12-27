@@ -1,0 +1,12 @@
+# Redis 8 enables the native vector query engine. A separate volume preserves
+# the original Redis 7 data for the base deployment.
+services:
+  redis:
+    image: redis:8.2-bookworm
+    volumes:
+      - redis_vector_data:/data
+  app:
+    environment:
+      REDIS_VECTOR_SEARCH: "1"
+volumes:
+  redis_vector_data:

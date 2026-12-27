@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0D3B2E" />
+    <meta name="description" content="بتير، دليلك إلى المواقع التراثية والجولات وبيوت الضيافة في فلسطين." />
+    <title>بتير | بوابتك لاكتشاف فلسطين التراثية</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./identity.css">
+    <link rel="stylesheet" href="./brand.css">
+  <link rel="stylesheet" href="./sections.css">
+  <link rel="icon" type="image/svg+xml" href="./brand/favicon.svg">
+  </head>
+  <body>
+    <div class="identity-ribbon"><img src="/palestine-flag.svg" alt="علم فلسطين"><a href="/#culture">بتير · من التراث الفلسطيني</a></div>
+    <header class="topbar">
+  <a class="brand" href="#home" aria-label="بتير، الرئيسية">
+    <img class="brand-emblem brand-image" src="./brand/emblem.svg" alt="" aria-hidden="true">
+    <span class="brand-copy"><strong>بتير</strong><small>BATTIR</small></span>
+  </a>
+  <nav class="main-nav" aria-label="التنقل الرئيسي">
+    <a class="active" href="#home">الرئيسية</a><a href="#places">المواقع التراثية</a><a href="/guides.html">المرشدون</a><a href="/guesthouses.html">بيوت الضيافة</a><a href="#insights">المؤشرات</a>
+    <a href="#my-bookings" id="bookingsNav" hidden>حجوزاتي</a>
+  </nav>
+  <details class="more-menu"><summary>القائمة <span aria-hidden="true">⌄</span></summary>
+    <nav class="menu-panel" aria-label="قائمة الصفحات">
+      <a href="#home">الرئيسية</a><a href="#places">المواقع التراثية</a><a href="/booking.html">إنشاء حجز</a>
+      <a href="/guides.html">المرشدون</a><a href="/guesthouses.html">بيوت الضيافة</a><a href="/reviews.html">التقييمات</a>
+      <a href="/monitor.html">مراقبة البيانات</a><a href="/schemas.html">نماذج قواعد البيانات</a><a href="/catalog.html">إدارة المدن والمواقع</a><a href="/semantic.html">البحث الدلالي</a><a href="/provider.html">لوحة مقدم الخدمة</a><a href="#culture">حنظلة والتراث</a><a href="#culture">عن بتير</a>
+    </nav>
+  </details>
+  <div class="top-actions">
+    <button class="button button-gold" id="registerButton" type="button">إنشاء حساب</button>
+    <button class="button button-outline" id="authButton" type="button">تسجيل الدخول</button>
+    <div class="user-menu" id="userMenu" hidden><span id="userGreeting"></span><button class="text-button" id="logoutButton" type="button">خروج</button></div>
+  </div>
+</header>
+
+    <main id="home">
+      <section class="hero" aria-labelledby="heroTitle">
+  <div class="hero-main">
+    <div class="hero-copy-block">
+      <div class="hero-lockup"><img src="./brand/emblem.svg" alt="" aria-hidden="true"><div><h1 id="heroTitle">بتير</h1><span>BATTIR</span></div></div>
+      <h2 class="hero-tagline">بوابتك إلى السياحة التراثية في فلسطين</h2>
+      <p class="hero-copy">من مدرجات بتير إلى أزقة المدن العتيقة، اكتشف حكايات الأمكنة واحجز تجربتك مع أهلها.</p>
+      <form class="search-panel" id="searchForm">
+        <label class="search-field"><span class="sr-only">ابحث عن موقع أو مدينة تراثية</span><span class="search-icon" aria-hidden="true">⌕</span><input name="q" placeholder="ابحث عن موقع أو مدينة..." autocomplete="off"></label>
+        <button class="button button-primary" type="submit">بحث</button>
+      </form>
+    </div>
+  </div>
+  <figure class="hero-visual">
+    <div class="hero-photo" role="img" aria-label="مدرجات قرية بتير في فلسطين"></div>
+    <figcaption><span><b>بتير</b> · مدرجات زراعية</span><a href="https://commons.wikimedia.org/wiki/File:Village_of_Battir.jpg" target="_blank" rel="noreferrer">الصورة: Labour Palestine · CC BY 2.0</a></figcaption>
+  </figure>
+  <nav class="hero-shortcuts" id="services" aria-label="استكشف الخدمات">
+    <a class="shortcut-card" href="#places"><span class="shortcut-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span><strong>المواقع التراثية</strong><small><b id="heroSiteCount">—</b> موقع للاستكشاف</small></span></a>
+    <a class="shortcut-card" href="/guides.html"><span class="shortcut-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="7" r="3"/><path d="M3 20v-2a7 7 0 0 1 14 0v2M18 4v11m0-10h4l-2 3 2 3h-4"/></svg></span><span><strong>المرشدون السياحيون</strong><small><b id="statGuides">—</b> مرشدون محليون</small></span></a>
+    <a class="shortcut-card" href="/guesthouses.html"><span class="shortcut-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 19V6m18 13v-7H3m0 4h18M6 12V8h6v4m1 0V8h5a3 3 0 0 1 3 3"/></svg></span><span><strong>بيوت الضيافة</strong><small><b id="statStays">—</b> إقامات محلية</small></span></a>
+    <a class="shortcut-card" href="/reviews.html"><span class="shortcut-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.8 5.8 6.4.9-4.6 4.5 1.1 6.3-5.7-3-5.7 3 1.1-6.3L2.8 9.7l6.4-.9z"/></svg></span><span><strong>التقييمات</strong><small>تجارب الزوار وآراؤهم</small></span></a>
+  </nav>
+</section>
+
+      <section class="home-overview" aria-label="أبرز الوجهات والإحصائيات">
+        <div class="home-overview-grid">
+          <div class="featured-column">
+            <div class="featured-heading">
+              <div><p class="eyebrow eyebrow-dark">حكايات من كل مدينة</p><h2>أبرز المواقع في فلسطين <span aria-hidden="true">✦</span></h2></div>
+              <a href="#places">عرض كل المواقع <span aria-hidden="true">←</span></a>
+            </div>
+            <div class="featured-grid" id="featuredSiteGrid" aria-live="polite"><div class="loading">نجهّز وجهاتك…</div></div>
+          </div>
+          <aside class="quick-stats">
+            <h2>مؤشرات السياحة</h2>
+            <article class="quick-stat-card"><span class="quick-stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="7" r="3"/><path d="M2 21v-2a7 7 0 0 1 14 0v2m2-9a5 5 0 0 1 4 5v4"/></svg></span><span><strong id="quickMonthVisits">—</strong><small>زيارة مكتملة هذا الشهر</small></span></article>
+            <article class="quick-stat-card"><span class="quick-stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-14 4h3m3 0h4"/></svg></span><span><strong id="quickGrowth">—</strong><small>مقارنة بالشهر الماضي</small></span></article>
+            <article class="quick-stat-card"><span class="quick-stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.8 5.8 6.4.9-4.6 4.5 1.1 6.3-5.7-3-5.7 3 1.1-6.3-4.6-4.5 6.4-.9z"/></svg></span><span><strong id="statRating">—</strong><small>متوسط رضا الزوار</small></span></article>
+          </aside>
+        </div>
+      </section>
+
+      <section class="impact-strip" aria-label="مجتمع بتير السياحي">
+        <div class="impact-title"><span>اكتشف</span><strong>فلسطين التراثية</strong></div>
+        <div class="impact-stat"><span class="impact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="7" r="3"/><path d="M2 21v-2a7 7 0 0 1 14 0v2m3-17v13m0-11h4l-2 3 2 3h-4"/></svg></span><strong id="impactGuides">—</strong><small>مرشدون محليون</small></div>
+        <div class="impact-stat"><span class="impact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20V6m18 14v-8H3m0 4h18M6 12V8h6v4m1 0V8h4a4 4 0 0 1 4 4"/></svg></span><strong id="impactStays">—</strong><small>بيوت ضيافة</small></div>
+        <div class="impact-stat"><span class="impact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></span><strong id="statSites">—</strong><small>موقع تراثي</small></div>
+        <div class="impact-stat"><span class="impact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-14 4h3m3 0h4"/></svg></span><strong id="statCities">—</strong><small>مدينة وقرية</small></div>
+        <span class="sr-only" id="statVisits">—</span>
+      </section>
+
+      <section class="section places-section" id="places">
+        <div class="section-heading">
+          <div><p class="eyebrow eyebrow-dark">دليل الوجهات</p><h2>المواقع <em>التراثية</em></h2></div>
+          <p class="section-description">تصفّح المواقع التراثية والأثرية في فلسطين، ثم افتح صفحة المكان لتتعرف إلى مرشديه وبيوت ضيافته وتحجز تجربتك.</p>
+        </div>
+        <div class="filter-row" id="categoryFilters" aria-label="تصفية المواقع">
+          <button class="filter-chip active" data-category="" type="button">كل الأماكن</button>
+          <button class="filter-chip" data-category="old-city" type="button">بلدات تاريخية</button>
+          <button class="filter-chip" data-category="archaeological" type="button">مواقع أثرية</button>
+          <button class="filter-chip" data-category="religious" type="button">مواقع دينية</button>
+          <button class="filter-chip" data-category="landscape" type="button">مشاهد ثقافية</button>
+          <button class="filter-chip" data-category="village" type="button">قرى تراثية</button>
+          <span class="result-count" id="resultCount"></span>
+        </div>
+        <div class="site-grid" id="siteGrid" aria-live="polite"></div>
+        <div class="recommendation-section" id="recommendationSection" hidden>
+          <div class="subsection-heading"><div><p class="eyebrow eyebrow-dark">على خُطى من يشبهونك</p><h3>قد تعجبك هذه الأماكن</h3></div><p>اقتراحات مبنية على اهتمامات الزوار ومساراتهم.</p></div>
+          <div class="recommendation-grid" id="recommendationGrid"></div>
+        </div>
+      </section>
+
+      <section class="culture-feature" id="culture" aria-labelledby="cultureTitle">
+  <img class="culture-art" src="./brand/emblem.svg" alt="شعار بتير بعناصر العمارة الفلسطينية وحنظلة">
+  <div class="culture-copy"><span class="culture-label">الهوية الفلسطينية</span><h2 id="cultureTitle">بتير وذاكرة المكان</h2><p>يجمع شعار بتير بين العمارة الحجرية والمدرجات وأغصان الزيتون والتطريز الفلسطيني. تظهر فيه شخصية حنظلة التي ابتكرها ناجي العلي.</p><a href="https://english.wafa.ps/page.aspx?id=JOJu8ha27788332341aJOJu8h" target="_blank" rel="noreferrer">عن حنظلة · وكالة وفا ↗</a></div>
+</section>
+      
+
+      <section class="section insights-section" id="insights">
+        <div class="section-heading insight-heading">
+          <div><p class="eyebrow eyebrow-dark">لوحة المؤشرات</p><h2>التحليلات <em>السياحية</em></h2></div>
+          <p class="section-description">مؤشرات تجريبية تساعد الجهات المحلية على فهم الإقبال، توزيع المواسم، وتحسين تجربة الزائر.</p>
+        </div>
+        <div class="insight-grid">
+          <article class="insight-card insight-wide">
+            <div class="card-heading"><div><span class="card-kicker">01 / الزيارات المكتملة</span><h3>المواقع الأكثر زيارة</h3></div><span class="chart-unit">عدد الزيارات</span></div>
+            <div class="bar-chart" id="topSitesChart"></div>
+          </article>
+          <article class="insight-card">
+            <div class="card-heading"><div><span class="card-kicker">02 / حركة الموسم</span><h3>الإقبال حسب الشهر</h3></div></div>
+            <div class="month-chart" id="monthlyChart"></div>
+          </article>
+          <article class="insight-card">
+            <div class="card-heading"><div><span class="card-kicker">03 / نبض الأسبوع</span><h3>أيام الذروة</h3></div></div>
+            <div class="weekday-list" id="weekdayList"></div>
+          </article>
+          <article class="insight-card rating-card">
+            <div class="card-heading"><div><span class="card-kicker">04 / صوت الزائر</span><h3>تقييم المواقع والمرشدين</h3></div></div>
+            <div class="rating-columns"><div><h4>المواقع</h4><div id="siteRatings"></div></div><div><h4>المرشدون</h4><div id="guideRatings"></div></div></div>
+            <div class="lead-time"><span>متوسط الحجز قبل الزيارة</span><strong><b id="leadTime">—</b> يومًا</strong></div>
+          </article>
+        </div>
+        <p class="data-note"><span>ⓘ</span> بيانات العرض مولّدة لأغراض النموذج الأكاديمي ولا تمثل أرقامًا رسمية.</p>
+      </section>
+
+      <section class="section bookings-section" id="my-bookings" hidden>
+        <div class="section-heading compact-heading"><div><p class="eyebrow eyebrow-dark">رحلتك القادمة</p><h2>حجوزاتي</h2></div><p class="section-description">تابع حالة الجولات والإقامات التي طلبتها.</p></div>
+        <div id="bookingList" class="booking-list"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+  <div class="footer-main"><div class="footer-intro"><a class="brand brand-footer" href="#home"><img class="brand-emblem brand-image" src="./brand/emblem.svg" alt=""><span class="brand-copy"><strong>بتير</strong><small>BATTIR</small></span></a><p>بوابتك إلى السياحة التراثية في فلسطين</p></div>
+  <nav class="footer-links" aria-label="روابط بتير"><a href="#places">المواقع التراثية</a><a href="/guides.html">المرشدون</a><a href="/guesthouses.html">بيوت الضيافة</a><a href="/booking.html">إنشاء حجز</a></nav>
+  <nav class="footer-links" aria-label="معلومات المنصة"><a href="#insights">التحليلات</a><a href="./sources.html">المراجع الرسمية</a><a href="./photo-credits.html">مصادر الصور وتراخيصها</a><a href="./catalog.html">إدارة المدن والمواقع</a><a href="./monitor.html">مراقبة البيانات</a><a href="./schemas.html">نماذج قواعد البيانات</a></nav></div>
+  <div class="footer-bottom"><span>بتير · منصة تجريبية للسياحة التراثية</span><a href="#home">العودة إلى الأعلى ↑</a></div>
+</footer>
+
+    <dialog id="dialog" class="dialog-shell">
+      <button class="dialog-close" id="dialogClose" type="button" aria-label="إغلاق">×</button>
+      <div id="dialogContent" class="dialog-content"></div>
+    </dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
+

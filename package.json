@@ -1,0 +1,27 @@
+{
+  "name": "palestine-heritage-tourism",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A course prototype for heritage tourism in Palestine using MongoDB, Neo4j, Cassandra, and Redis.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed": "node src/seed.js",
+    "update-catalog": "node src/update-catalog.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cassandra-driver": "^4.10.0",
+    "connect-redis": "^11.0.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-session": "^1.19.0",
+    "mongodb": "^7.10.0",
+    "neo4j-driver": "^6.3.2",
+    "redis": "^6.4.0"
+  }
+}

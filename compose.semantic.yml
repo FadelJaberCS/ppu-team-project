@@ -1,0 +1,17 @@
+# Optional local multilingual encoder. The four database services remain unchanged.
+services:
+  encoder:
+    build: ./encoder
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8090/health', timeout=5)"]
+      interval: 10s
+      timeout: 8s
+      retries: 30
+      start_period: 60s
+  app:
+    environment:
+      SEMANTIC_ENCODER_URL: http://encoder:8090
+    depends_on:
+      encoder:
+        condition: service_healthy
